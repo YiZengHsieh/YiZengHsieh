@@ -19,18 +19,32 @@ window.CV = {
     links: {
       lab: "http://cihci.ee.ntust.edu.tw/",
       // Fill these in and they will appear automatically; leave "" to hide.
-      scholar: "",
+      scholar: "https://scholar.google.com/citations?user=2bV2SHIAAAAJ",
       orcid: "",
-      linkedin: "",
-      github: "",
+      linkedin: "https://www.linkedin.com/in/yi-zeng-hsieh-51162672",
+      github: "https://github.com/YiZengHsieh",
       cvPdf: "" // e.g. "assets/Yi-Zeng_Hsieh_CV.pdf"
     },
     bio: [
       "Yi-Zeng Hsieh is a Professor in the Department of Electrical Engineering at National Taiwan University of Science and Technology (NTUST), where he leads the Computational Intelligence and Human-Computer Interaction (CIHCI) Laboratory. He received his B.S., M.S., and Ph.D. degrees in Computer Science and Information Engineering from National Central University, Taiwan, under the supervision of Prof. Mu-Chun Su.",
       "After his doctorate he was a visiting scholar at Harvard Medical School (Beth Israel Deaconess Medical Center), a postdoctoral fellow at National Taiwan University, and a principal engineer at MStar Semiconductor. He then held faculty positions at Shih Chien University, Southern Taiwan University of Science and Technology, and National Taiwan Ocean University, before joining NTUST in 2022. He was a visiting scholar at Stanford University in 2024.",
-      "His research spans deep learning, generative AI, computer vision, human-computer interaction, embedded systems, and robotics, with applications in assistive technology for the visually impaired, smart aquaculture, medical imaging, autonomous driving, and energy systems. He is an IEEE Senior Member and serves as Editor-in-Chief of Discover Computing and of the Journal of Artificial Intelligence and Science Communication."
+      "His research spans deep learning, generative AI, computer vision, human-computer interaction, embedded systems, and robotics, with applications in assistive technology for the visually impaired, smart aquaculture, medical imaging, autonomous driving, and energy systems. He is an IEEE Senior Member and serves as Editor-in-Chief of Discover Computing and of the Journal of Artificial Intelligence and Science Communication. His publications have received over 1,260 citations (h-index 20, i10-index 29; Google Scholar, December 2026), with research keywords including edge AI, Transformers, large language models, and diffusion models."
     ]
   },
+
+  /* ---------- News (latest first) ---------- */
+  news: [
+    { date: "Dec 2026", text: "Exhibited the smart pressure-sensing pneumatic surgical mattress and OceanEye AI at the 10th Taiwan Healthcare Expo (Dec 3–6, Taipei Nangang Exhibition Center)." },
+    { date: "Dec 2026", text: "Ocean Conservation Administration project: 3D digital-twin smart monitoring of coral reefs, combining AI fish recognition and 3D rendering for coral volume and health assessment." },
+    { date: "Nov 2026", text: "OceanEye AI, a multimodal smart monitoring and aquaculture decision platform, received the 23rd National Innovation Award and was showcased at the InnoZone Innovation Technology Expo." },
+    { date: "Nov 2026", text: "Appointed Conference General Chair (Honorary) of GAIB 2027, the 3rd International Conference on Generative Artificial Intelligence for Business." },
+    { date: "Nov 2026", text: "Invited talk on implementing dual-NPU collective communication (CCL) in the vLLM architecture on MediaTek Genio 720, Domestic Chip AI Forum, NTUH International Convention Center." },
+    { date: "Oct 2026", text: "TwinGrid-AIDC, a compute–grid digital-twin platform for AI data centers, exhibited at HANNOVER MESSE 2026, Germany." },
+    { date: "Oct 2026", text: "OceanEye AI team won 1st Place (NT$250,000) at the first NTUST Youth Startup Hackathon." },
+    { date: "Oct 2026", text: "New preprint on arXiv and GitHub: GM-GReFEL — Geometry-Guided Spatiotemporal State-Space Learning for Robust Dynamic Facial Expression Recognition (with Yudhistira)." },
+    { date: "Sep 2026", text: "Session Chair at CPESE 2026, Osaka University, Japan." },
+    { date: "Sep 2026", text: "Ph.D. advisee Cheng-Hou Chou received the 2026 Future Technology Award." }
+  ],
 
   interests: [
     { name: "Deep Learning & Generative AI", icon: "brain" },
@@ -266,6 +280,9 @@ window.CV = {
   /* ---------- Honors & awards ----------
      cat: "personal" | "paper" | "student"                                    */
   honors: [
+    { year: 2027, cat: "personal", text: "Conference General Chair (Honorary), GAIB 2027 — 3rd International Conference on Generative Artificial Intelligence for Business" },
+    { year: 2026, cat: "student", text: "23rd National Innovation Award — OceanEye AI: Multimodal Smart Monitoring and Aquaculture Decision Platform" },
+    { year: 2026, cat: "student", text: "1st Place, First NTUST Youth Startup Hackathon — OceanEye AI (NT$250,000)" },
     { year: 2026, cat: "personal", text: "Editor-in-Chief, Discover Computing" },
     { year: 2026, cat: "personal", text: "Editor-in-Chief, Journal of Artificial Intelligence and Science Communication" },
     { year: 2026, cat: "personal", text: "Scholar ranking: #155 worldwide and #6 in Taiwan" },
@@ -336,6 +353,8 @@ window.CV = {
   ],
 
   conferenceRoles: [
+    "Conference General Chair (Honorary), GAIB 2027 — 3rd International Conference on Generative Artificial Intelligence for Business",
+    "Session Chair, CPESE 2026 (Osaka University, Japan)",
     "General Chair, 30th Conference on Technologies and Applications of Artificial Intelligence (TAAI 2025)",
     "Program Chair, Program Co-Chair & Doctoral Colloquium Chair, IEEE AVSS 2025",
     "Area Chair, IEEE International Conference on Multimedia and Expo (ICME 2025, 2026)",
@@ -395,6 +414,8 @@ window.CV = {
 
   /* ---------- Invited talks (selected) ---------- */
   talks: [
+    { year: 2026, text: "OceanEye AI: Multimodal Smart Monitoring and Aquaculture Decision Platform — Invited Talk, 2026 InnoZone Innovation Technology Expo, Dec 5, 2026" },
+    { year: 2026, text: "Implementing Dual-NPU Collective Communication (CCL) in the vLLM Architecture on MediaTek Genio 720 — Domestic Chip AI Forum, NTUH International Convention Center, Nov 2026" },
     { year: 2026, text: "Keynote, EMIS 2026 — 5th International Conference on Engineering Management and Information Science" },
     { year: 2023, text: "Smart Aquaculture Systems — National Yang Ming Chiao Tung University (Tainan Campus)" },
     { year: 2022, text: "Deep Learning for Wake-Effect Analysis in Offshore Wind Farms — China Steel Corporation" },

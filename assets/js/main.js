@@ -221,6 +221,13 @@
   $("courseList").innerHTML = chips(CV.teaching.courses);
   $("advising").textContent = CV.advising;
 
+  /* ---------- News ---------- */
+  if (CV.news) {
+    $("newsList").innerHTML = CV.news.map(function (n) {
+      return '<li><span class="h-year">' + esc(n.date) + "</span><span>" + esc(n.text) + "</span></li>";
+    }).join("");
+  }
+
   /* ---------- Talks ---------- */
   $("talkList").innerHTML = CV.talks.map(function (t) {
     return '<li><span class="h-year">' + t.year + "</span><span>" + esc(t.text) + "</span></li>";
