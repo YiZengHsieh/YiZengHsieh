@@ -79,6 +79,7 @@ window.CV = {
 
   /* ---------- Experience ---------- */
   experience: [
+    { role: "Vice Dean", org: "College of Electrical Engineering and Computer Science, National Taiwan University of Science and Technology", period: "Feb 2027 – Present", current: true },
     { role: "Professor", org: "Dept. of Electrical Engineering, National Taiwan University of Science and Technology", period: "Aug 2024 – Present", current: true },
     { role: "Visiting Scholar", org: "Stanford University, Stanford, CA, USA", period: "Jul 2024" },
     { role: "Associate Professor", org: "Dept. of Electrical Engineering, National Taiwan University of Science and Technology", period: "Feb 2022 – Jul 2024" },
