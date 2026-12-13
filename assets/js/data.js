@@ -436,7 +436,8 @@ window.CV = {
 
   /* ---------- System demos (YouTube video IDs) ---------- */
   demos: [
-    { id: "QCoxvTgt-Yg", title: "The mastermind behind Foxconn's NT$5 million acquisition of AI fish farming technology has been revealed." },
+    { id: "OIkxd8OeIZY", title: "3D Digital-Twin Smart Monitoring of Coral Reefs (Ocean Conservation Administration project)" },
+    { id: "QCoxvTgt-Yg", title: "Offshore Cage Aquaculture — Interview: The Mastermind Behind Foxconn's NT$5 Million Acquisition of AI Fish Farming Technology (1111 Job Bank)" },
     { id: "9Dwp6oF8DuA", title: "Self-Attention Deep Neural Network for Vehicle Tracking" },
     { id: "qd5Ep31tGzA", title: "OpenPose-Based Sexual Maturity Analysis of Cobia Broodstock" },
     { id: "Bo0YbVjyI50", title: "Single-Stage Instance Segmentation for Fish Information Analysis" },
