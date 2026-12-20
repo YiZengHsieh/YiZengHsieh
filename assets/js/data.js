@@ -28,12 +28,14 @@ window.CV = {
     bio: [
       "Yi-Zeng Hsieh is a Professor in the Department of Electrical Engineering at National Taiwan University of Science and Technology (NTUST), where he leads the Computational Intelligence and Human-Computer Interaction (CIHCI) Laboratory. He received his B.S., M.S., and Ph.D. degrees in Computer Science and Information Engineering from National Central University, Taiwan, under the supervision of Prof. Mu-Chun Su.",
       "After his doctorate he was a visiting scholar at Harvard Medical School (Beth Israel Deaconess Medical Center), a postdoctoral fellow at National Taiwan University, and a principal engineer at MStar Semiconductor. He then held faculty positions at Shih Chien University, Southern Taiwan University of Science and Technology, and National Taiwan Ocean University, before joining NTUST in 2022. He was a visiting scholar at Stanford University in 2024.",
-      "His research spans deep learning, generative AI, computer vision, human-computer interaction, embedded systems, and robotics, with applications in assistive technology for the visually impaired, smart aquaculture, medical imaging, autonomous driving, and energy systems. He is an IEEE Senior Member and serves as Editor-in-Chief of Discover Computing and of the Journal of Artificial Intelligence and Science Communication. His publications have received over 1,260 citations (h-index 20, i10-index 29; Google Scholar, December 2026), with research keywords including edge AI, Transformers, large language models, and diffusion models."
+      "His research spans deep learning, generative AI, computer vision, human-computer interaction, embedded systems, and robotics, with applications in assistive technology for the visually impaired, smart aquaculture, medical imaging, autonomous driving, and energy systems. He is an IEEE Senior Member and serves as Editor-in-Chief of Discover Computing and of the Journal of Artificial Intelligence and Science Communication. His publications have received over 1,270 citations (h-index 20, i10-index 29; Google Scholar, December 2026), with research keywords including edge AI, Transformers, large language models, and diffusion models."
     ]
   },
 
   /* ---------- News (latest first) ---------- */
   news: [
+    { date: "Dec 2026", text: "CIHCI Lab student teams won 1st Place, 2nd Place, 3rd Place, and an Honorable Mention at the Ministry of Education 2026 Intelligent Innovation Cross-Domain Competition." },
+    { date: "Dec 2026", text: "New paper with Ph.D. student Theophilus Ezra Nugroho Pandin: AU-MambaFER, submitted to IEEE Transactions on Image Processing and available on arXiv (arXiv:2612.20571)." },
     { date: "Dec 2026", text: "Exhibited the smart pressure-sensing pneumatic surgical mattress and OceanEye AI at the 10th Taiwan Healthcare Expo (Dec 3–6, Taipei Nangang Exhibition Center)." },
     { date: "Dec 2026", text: "Ocean Conservation Administration project: 3D digital-twin smart monitoring of coral reefs, combining AI fish recognition and 3D rendering for coral volume and health assessment." },
     { date: "Nov 2026", text: "OceanEye AI, a multimodal smart monitoring and aquaculture decision platform, received the 23rd National Innovation Award and was showcased at the InnoZone Innovation Technology Expo." },
@@ -160,6 +162,7 @@ window.CV = {
     { type: "chapter", year: 2008, authors: "M. C. Su, Y. Z. Hsieh, D. Y. Huang, Y. X. Zhao, C. C. Sun", title: "A Vision-Based Travel Aid for the Blind", venue: "In E. A. Zoeller (Ed.), Pattern Recognition Theory and Application, pp. 73–89. Nova Science Publishers, New York, 2008" },
 
     // ---- Conference papers ----
+    { type: "conference", year: 2026, authors: "Y.-X. Zhao, A.-W. Chen, Y. Lee, M.-C. Su, Y.-Z. Hsieh", title: "A Study on AI-Based Coloring for the Delay and Prevention of Dementia", venue: "IEEE 15th Global Conference on Consumer Electronics (GCCE), 2026, pp. 1486–1488", doi: "10.1109/GCCE70022.2026.11819360" },
     { type: "conference", year: 2026, authors: "C.-J. Chien, A. Y.-K. Khoo, Y.-H. Meng, M.-C. Su, Y.-Z. Hsieh", title: "Federated Digital Twin-Driven Renewable Energy Management for Sustainable Edge Data Centers", venue: "4th International Conference on Power and Renewable Energy Engineering (PREE), 2026" },
     { type: "conference", year: 2026, authors: "C.-J. Chien, A. Y.-K. Khoo, Y.-H. Meng, M.-C. Su, Y.-Z. Hsieh", title: "Energy-Efficient AI Scheduling Framework for Sustainable Edge Data Centers Using Federated Digital Twins", venue: "13th International Conference on Power and Energy Systems Engineering (CPESE), 2026" },
     { type: "conference", year: 2026, authors: "C. Chen, Y.-H. Meng, A. Y.-K. Khoo, M.-C. Su, F.-H. Nan, Y.-Z. Hsieh", title: "AI-Enabled Digital Twin System for Autonomous Underwater Vehicles in Coral Reef Monitoring and Environmental Intelligence", venue: "International Conference on System Science and Engineering (ICSSE), 2026" },
@@ -290,6 +293,7 @@ window.CV = {
   honors: [
     { year: 2027, cat: "personal", text: "Conference General Chair (Honorary), GAIB 2027 — 3rd International Conference on Generative Artificial Intelligence for Business" },
     { year: 2026, cat: "student", text: "23rd National Innovation Award — OceanEye AI: Multimodal Smart Monitoring and Aquaculture Decision Platform" },
+    { year: 2026, cat: "student", text: "1st Place, 2nd Place, 3rd Place and Honorable Mention, Ministry of Education 2026 Intelligent Innovation Cross-Domain Competition — CIHCI Lab student teams" },
     { year: 2026, cat: "student", text: "1st Place, First NTUST Youth Startup Hackathon — OceanEye AI (NT$250,000)" },
     { year: 2026, cat: "personal", text: "Editor-in-Chief, Discover Computing" },
     { year: 2026, cat: "personal", text: "Editor-in-Chief, Journal of Artificial Intelligence and Science Communication" },
