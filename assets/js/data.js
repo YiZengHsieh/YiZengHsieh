@@ -34,6 +34,7 @@ window.CV = {
 
   /* ---------- News (latest first) ---------- */
   news: [
+    { date: "Dec 2026", text: "Named a World Top 5% Scholar in Computer Science and Information Technology in the ScholarlyIndex 2026 Official Edition (Top 1000 Scholar); in the 2021–2025 topic ranking for Geography and Environmental Studies & Water Quality Monitoring Technologies, ranked #65 worldwide (Top 0.77%) and #8 in Taiwan." },
     { date: "Dec 2026", text: "CIHCI Lab student teams won 1st Place, 2nd Place, 3rd Place, and an Honorable Mention at the Ministry of Education 2026 Intelligent Innovation Cross-Domain Competition." },
     { date: "Dec 2026", text: "New paper with Ph.D. student Theophilus Ezra Nugroho Pandin: AU-MambaFER, submitted to IEEE Transactions on Image Processing and available on arXiv (arXiv:2612.20571)." },
     { date: "Dec 2026", text: "Exhibited the smart pressure-sensing pneumatic surgical mattress and OceanEye AI at the 10th Taiwan Healthcare Expo (Dec 3–6, Taipei Nangang Exhibition Center)." },
@@ -298,6 +299,7 @@ window.CV = {
     { year: 2026, cat: "personal", text: "Editor-in-Chief, Discover Computing" },
     { year: 2026, cat: "personal", text: "Editor-in-Chief, Journal of Artificial Intelligence and Science Communication" },
     { year: 2026, cat: "personal", text: "Scholar ranking: #155 worldwide and #6 in Taiwan" },
+    { year: 2026, cat: "personal", text: "World Top 5% Scholar in Computer Science and Information Technology — ScholarlyIndex 2026 Official Edition (Top 1000 Scholar)" },
     { year: 2026, cat: "personal", text: "Top 5% worldwide in Electrical Engineering" },
     { year: 2026, cat: "paper", text: "Best Paper Award, 16th National Conference on Web Intelligence and Applications (NCWIA) — student advisee" },
     { year: 2026, cat: "student", text: "Future Technology Award, Taiwan Innotech Expo" },
