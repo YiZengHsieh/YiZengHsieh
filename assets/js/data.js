@@ -357,6 +357,8 @@ window.CV = {
   editorial: [
     "Editor-in-Chief, Discover Computing (2026– )",
     "Editor-in-Chief, Journal of Artificial Intelligence and Science Communication (2026– )",
+    "Editor, Soft Computing",
+    "Editor, International Journal of Pattern Recognition and Artificial Intelligence",
     "Guest Editor, Journal of Marine Science and Technology (2024)",
     "Guest Editor, Computer Science and Information Systems — Deep Learning in Intelligent IoT and 5G (2024)",
     "Guest Editor, Applied Sciences — Special Issue “Deep Learning in Image Recognition” (2023)",
@@ -366,13 +368,15 @@ window.CV = {
 
   conferenceRoles: [
     "Conference General Chair (Honorary), GAIB 2027 — 3rd International Conference on Generative Artificial Intelligence for Business",
+    "General Chair, 5th International Conference on Computer Applications Technology",
+    "Keynote Speaker, 2nd International Connect on Animal Science and Veterinary Medicine (2026)",
     "Session Chair, CPESE 2026 (Osaka University, Japan)",
     "General Chair, 30th Conference on Technologies and Applications of Artificial Intelligence (TAAI 2025)",
     "Program Chair, Program Co-Chair & Doctoral Colloquium Chair, IEEE AVSS 2025",
     "Area Chair, IEEE International Conference on Multimedia and Expo (ICME 2025, 2026)",
     "Area Chair, IEEE AVSS 2026",
     "Keynote Speaker, 5th International Conference on Engineering Management and Information Science (EMIS 2026)",
-    "Publication Chair, MIIPSC 2027 · AIMVC 2026 · EKI 2024",
+    "Publication Chair, MIIPSC 2027 · AIMVC 2026 · CVNMAI 2027 · EKI 2024",
     "Program Co-Chair, CVGIP 2025 · IWAIT 2025",
     "Special Session Chair, IEEE ICCE-TW (2023, 2026), IWAIT 2026, ITAOI (2021, 2023–2026), NCWIA (2024, 2025), ICKII (2024, 2025), CVGIP (2019–2024), ISPACS 2021, IC3 (2019, 2021), FC 2020",
     "Session Chair, IEEE GCCE (2024, 2025), ICASI 2025, ICCT-Pacific 2025, ICCCI (2024, 2025)",
@@ -426,6 +430,7 @@ window.CV = {
 
   /* ---------- Invited talks (selected) ---------- */
   talks: [
+    { year: 2026, text: "Keynote Speaker, 2nd International Connect on Animal Science and Veterinary Medicine, 2026" },
     { year: 2026, text: "OceanEye AI: Multimodal Smart Monitoring and Aquaculture Decision Platform — Invited Talk, 2026 InnoZone Innovation Technology Expo, Dec 5, 2026" },
     { year: 2026, text: "Implementing Dual-NPU Collective Communication (CCL) in the vLLM Architecture on MediaTek Genio 720 — Domestic Chip AI Forum, NTUH International Convention Center, Nov 2026" },
     { year: 2026, text: "Keynote, EMIS 2026 — 5th International Conference on Engineering Management and Information Science" },
