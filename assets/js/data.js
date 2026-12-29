@@ -34,6 +34,7 @@ window.CV = {
 
   /* ---------- News (latest first) ---------- */
   news: [
+    { date: "Dec 2026", text: "Prof. Yi-Zeng Hsieh and team members 吳家瑄、鄒承儫、洪子鈞、林哲揚 received the 23rd National Innovation Award at the award ceremony held on Dec 29 at the Grand Hi-Lai Taipei." },
     { date: "Dec 2026", text: "Named a World Top 5% Scholar in Computer Science and Information Technology in the ScholarlyIndex 2026 Official Edition (Top 1000 Scholar); in the 2021–2025 topic ranking for Geography and Environmental Studies & Water Quality Monitoring Technologies, ranked #65 worldwide (Top 0.77%) and #8 in Taiwan." },
     { date: "Dec 2026", text: "CIHCI Lab student teams won 1st Place, 2nd Place, 3rd Place, and an Honorable Mention at the Ministry of Education 2026 Intelligent Innovation Cross-Domain Competition." },
     { date: "Dec 2026", text: "New paper with Ph.D. student Theophilus Ezra Nugroho Pandin: AU-MambaFER, submitted to IEEE Transactions on Image Processing and available on arXiv (arXiv:2612.20571)." },
