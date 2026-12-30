@@ -34,6 +34,7 @@ window.CV = {
 
   /* ---------- News (latest first) ---------- */
   news: [
+    { date: "Dec 2026", text: "TwinGrid AIDC 算網雙生平台由國立臺灣科技大學電機系計算式智慧暨人機互動實驗室（CIHCI Lab）打造，將「AI 運算」與「電網調度」無縫融合。平台整合機櫃配置、GPU、冷卻系統與運算排程，動工前即精準掌握逐時用電曲線，讓業者與供電者有共同語言。透過暖啟動試跑與聯邦式協同投票，每個機櫃即時回報狀態，毫秒間將任務交給最適合的節點。GPU 功率映射技術以消費級 RTX 重現 A100／H100 的用電行為，搭配 3D 數位孿生，機房的熱與氣流一目了然。當電網發出呼叫，GPU 秒級降載、冷卻系統分鐘級降載，AI 運算零中斷。系統已在真實運算中心穩定運行，讓資料中心從用電大戶，成為電網最聰明的彈性力量。 Watch the video: https://www.youtube.com/watch?v=zIRm2r020ps" },
     { date: "Dec 2026", text: "Prof. Yi-Zeng Hsieh and team members 吳家瑄、鄒承儫、洪子鈞、林哲揚 received the 23rd National Innovation Award at the award ceremony held on Dec 29 at the Grand Hi-Lai Taipei." },
     { date: "Dec 2026", text: "Named a World Top 5% Scholar in Computer Science and Information Technology in the ScholarlyIndex 2026 Official Edition (Top 1000 Scholar); in the 2021–2025 topic ranking for Geography and Environmental Studies & Water Quality Monitoring Technologies, ranked #65 worldwide (Top 0.77%) and #8 in Taiwan." },
     { date: "Dec 2026", text: "CIHCI Lab student teams won 1st Place, 2nd Place, 3rd Place, and an Honorable Mention at the Ministry of Education 2026 Intelligent Innovation Cross-Domain Competition." },
@@ -455,6 +456,7 @@ window.CV = {
 
   /* ---------- System demos (YouTube video IDs) ---------- */
   demos: [
+    { id: "zIRm2r020ps", title: "TwinGrid AIDC — Compute–Grid Digital-Twin Platform for AI Data Centers" },
     { id: "OIkxd8OeIZY", title: "3D Digital-Twin Smart Monitoring of Coral Reefs (Ocean Conservation Administration project)" },
     { id: "QCoxvTgt-Yg", title: "Offshore Cage Aquaculture — Interview: The Mastermind Behind Foxconn's NT$5 Million Acquisition of AI Fish Farming Technology (1111 Job Bank)" },
     { id: "9Dwp6oF8DuA", title: "Self-Attention Deep Neural Network for Vehicle Tracking" },
